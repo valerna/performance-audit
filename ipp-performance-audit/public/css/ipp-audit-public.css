@@ -1,0 +1,30 @@
+.ipp-audit-beacon {
+    display: none !important;
+}
+
+.ipp-audit-timing-marker {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Debug mode styles */
+body.ipp-audit-debug::before {
+    content: "IPP Audit Active";
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(103, 126, 234, 0.9);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    z-index: 999999;
+    pointer-events: none;
+}
+
+.ipp-audit-debug .ipp-audit-marker {
+    outline: 2px dashed rgba(255, 0, 0, 0.3);
+}
